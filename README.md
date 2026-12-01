@@ -31,3 +31,7 @@ adb install -r app/build/outputs/apk/release/app-release.apk
 ```
 
 要件: minSdk 26 (Android 8.0) / targetSdk 35
+
+## ライセンス
+
+[MIT](LICENSE)
