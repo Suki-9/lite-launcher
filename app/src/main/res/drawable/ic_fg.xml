@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 3本の行 + 右端の「波」ドット -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#FFFFFFFF" android:pathData="M36,40h28a3,3 0 0 1 0,6h-28a3,3 0 0 1 0,-6z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M36,51h22a3,3 0 0 1 0,6h-22a3,3 0 0 1 0,-6z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M36,62h28a3,3 0 0 1 0,6h-28a3,3 0 0 1 0,-6z" />
+    <path android:fillColor="#FF8AB4F8" android:pathData="M68,54m-4,0a4,4 0 1 1 8,0a4,4 0 1 1 -8,0" />
+</vector>
